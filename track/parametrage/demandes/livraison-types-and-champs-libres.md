@@ -26,7 +26,9 @@ Cliquez sur un type ou sur **Ajouter un type**, puis sur **Modifier** :
 
 * **Libellé\*** : nom du type, visible partout dans l'application ;
 * **Description** ;
-* **Logo\*** : icône qui permet de reconnaître le type d'un coup d'œil.
+* **Logo\*** : icône qui permet de reconnaître le type d'un coup d'œil ;
+* **Destinataire(s) email de retard** : une ou plusieurs adresses email (saisie libre, validée avec Entrée), destinataires des alertes de retard des demandes de ce type. Les adresses sont vérifiées à l'enregistrement et le champ peut rester vide ;
+* **Email au demandeur** : case à cocher qui indique que le demandeur doit aussi recevoir l'email d'alerte de retard.
 
 Dans **Champs pour ce type**, ajoutez les champs libres avec **+** et cochez _Affiché / Obligatoire_ à la création et à la modification. Cliquez sur **Enregistrer**.
 
