@@ -20,7 +20,7 @@ Allez dans **Paramétrage | Utilisateurs | Utilisateurs** et cliquez sur **Nouve
 | **Rôle**                             | Donne accès aux fonctionnalités.                                                                                                                                   |
 | **Nom d'utilisateur**                | Nom affiché dans l'application et identifiant sur le **nomade**. Doit être unique.                                                                                 |
 | **Email**                            | Identifiant sur le **web** et adresse de réception des notifications. Doit être unique. Le bouton « ajouter un mail » permet d'ajouter 2 adresses supplémentaires. |
-| **Mot de passe** / **Confirmer**     | 8 caractères minimum, dont 1 caractère spécial, 1 chiffre et 1 majuscule.                                                                                          |
+| **Mot de passe** / **Confirmer**     | Non demandés à la création : voir l'encadré ci-dessous. Disponibles à la modification (8 caractères minimum, dont 1 caractère spécial, 1 chiffre et 1 majuscule).  |
 | **Clé de connexion nomade**          | Mot de passe de l'application nomade, entre 14 et 24 caractères.                                                                                                   |
 | **Numéro de téléphone**, **Adresse** | Coordonnées de l'utilisateur.                                                                                                                                      |
 | **Langue**                           | Langue de l'application (français ou anglais par défaut).                                                                                                          |
@@ -30,6 +30,10 @@ Allez dans **Paramétrage | Utilisateurs | Utilisateurs** et cliquez sur **Nouve
 | **Dropzone**                         | Emplacement affecté à l'utilisateur pour les arrivages de traçabilité. Si l'utilisateur est acheteur, la dropzone figure sur l'étiquette d'unité de tracking.      |
 | **Code signataire**                  | Code PIN à 4 caractères pour signer les acheminements groupés.                                                                                                     |
 | **Livreur**                          | Indique un chauffeur-livreur du module Track.                                                                                                                      |
+
+{% hint style="info" %}
+À la création, le formulaire n'affiche pas de champ mot de passe : un mot de passe aléatoire est généré. L'utilisateur reçoit un email « Création de votre compte » avec un bouton **Mot de passe oublié** qui ouvre la page pour définir son mot de passe. Aucun email n'est envoyé si l'utilisateur est inactif, sans adresse email valide ou en connexion SSO.
+{% endhint %}
 
 <figure><img src="https://806097355-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fid6mpmGgIXZ3CFWUO3AX%2Fuploads%2FSsXo4sEAGNoC5Hmat3Rr%2Fimage.png?alt=media&#x26;token=d450edc5-abc8-4a93-b26e-17756fddbe43" alt=""><figcaption></figcaption></figure>
 
