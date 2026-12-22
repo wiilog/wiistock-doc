@@ -25,6 +25,8 @@ La première colonne est constituée de 5 parties différentes :&#x20;
 
 **Historique des statuts** : cette partie sert à suivre l’avancée de la demande. Cette historique varie en fonction de si la demande est une livraison, une livraison/collecte, ou une collecte. Le bandeau est haut est le statut en cours de la demande (en vert). Les statuts en bleu sont les statuts passés, en vert le statut en cours, en gris les statuts futurs. Des statuts peuvent être rouges également dans le cas d’événements (voir plus bas)
 
+Sous chaque statut atteint, vous voyez la date, l’heure et, lorsqu’il est connu, le nom de l’utilisateur à l’origine du changement. Pour une demande créée par import, les statuts posés à sa création portent le nom de l’utilisateur à l’origine de l’import.
+
 **Dates** : cette partie contient les différentes dates importantes pour la demande. Dans le cas d’une livraison, ou d’une livraison/collecte, elle contiendra la date et l’heure attendue de livraison. Dans le cas d’une collecte, elle contient la date attendue de collecte et la date validée avec le patient (si elle a été renseignée)
 
 **Autres informations** : cette partie contient toutes les autres informations sur la demande, qui changent en fonction du type de la demande
@@ -50,6 +52,8 @@ Liste de colis
 ## Historique de transport
 
 La partie Historique de transport permet de voir tous les événements qui se sont passés sur la demande, et qui ne sont pas forcément visibles sur l’historique des statuts de la demande.
+
+Les événements issus de l’action d’un utilisateur indiquent son nom (modification, affectation à une tournée, acceptation, sous-traitance manuelle, rejet d’une livraison, etc.). Les événements automatiques restent sans nom, par exemple « La demande a été sous-traitée ».
 
 Chaque événement est représenté par une icône :&#x20;
 
