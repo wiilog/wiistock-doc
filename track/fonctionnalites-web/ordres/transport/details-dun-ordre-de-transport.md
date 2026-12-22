@@ -29,7 +29,8 @@ Détails ordre de transport
    \- Plus bas au milieu : type de la livraison et/ou de la collecte\
    \- En haut du bandeau avec le statut : si le CLB a indiqué une urgence, un bandeau rouge sera positionné avec le niveau de l’urgence
 2. &#x20;**Historique des statuts** : cette partie sert à suivre l’avancée de l’ordre.\
-   Cette historique varie en fonction de si l’ordre est une livraison, une livraison/collecte, ou une collecte. Le bandeau est haut est le statut en cours de l’ordre (en vert). Les statuts en bleu sont les statuts passés, en vert le statut en cours, en gris les statuts futurs. Des statuts peuvent être rouges également dans le cas d’événements
+   Cette historique varie en fonction de si l’ordre est une livraison, une livraison/collecte, ou une collecte. Le bandeau est haut est le statut en cours de l’ordre (en vert). Les statuts en bleu sont les statuts passés, en vert le statut en cours, en gris les statuts futurs. Des statuts peuvent être rouges également dans le cas d’événements\
+   Sous chaque statut atteint, vous voyez la date, l’heure et, lorsqu’il est connu, le nom de l’utilisateur à l’origine du changement.
 3. **Dates** : cette partie contient les différentes dates importantes pour la demande. Dans le cas d’une livraison, ou d’une livraison/collecte, elle contiendra la date et l’heure attendue de livraison. Dans le cas d’une collecte, elle contient la date attendue de collecte et la date validée avec le patient (si elle a été renseignée) ainsi que le créneau de passage
 4. **Détails transports** : cette partie contient les informations de la tournée sur laquelle est positionnée l’ordre. Si vous avez affecté l’ordre à la tournée, vous verrez le numéro de la tournée (qui est un lien cliquable et permet d’accéder au détail de la tournée) et le livreur qui va réaliser la tournée
 5. **Autres informations** : cette partie contient toutes les autres informations sur la demande, qui changent en fonction du type de la demande
@@ -45,6 +46,8 @@ Détails d'un ordre de transport, partie Informations patient
 ### Historique de transport
 
 La partie Historique de transport permet de voir tous les événements qui se sont passés sur la demande et l’ordre, et qui ne sont pas forcément visibles sur l’historique des statuts de l’ordre.
+
+Les événements issus de l’action d’un utilisateur indiquent son nom (modification, affectation à une tournée, acceptation, sous-traitance manuelle, rejet d’une livraison, etc.). Les événements automatiques restent sans nom, par exemple « La demande a été sous-traitée ».
 
 {% embed url="https://www.screencast.com/t/Kl9nezUNT" %}
 Détails d'un ordre de transport, partie Historique de transport
