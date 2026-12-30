@@ -21,7 +21,7 @@ Vous pouvez créer un utilisateur depuis le paramétrage, depuis une demande sur
 | **Statut**                                                                    | Actif ou inactif. Un utilisateur inactif ne peut plus se connecter.                                                                    |
 | **Rôle**                                                                      | Donne accès aux fonctionnalités.                                                                                                       |
 | **Identifiant utilisateur**                                                   | Identifiant de connexion sur le **web**. Doit être unique et format email.                                                             |
-| **Mot de passe / Confirmer le mot de passe**                                  | 8 caractères minimum, dont 1 caractère spécial, 1 chiffre et 1 majuscule.                                                              |
+| **Mot de passe / Confirmer le mot de passe**                                  | En modification uniquement : 8 caractères minimum, dont 1 caractère spécial, 1 chiffre et 1 majuscule.                                 |
 | **Types de livraison, d'acheminement, de service, de tournée, de production** | Types de demandes visibles par l'utilisateur. Voir ci-dessous.                                                                         |
 | **Groupes de visibilité**                                                     | Limite les références du stock visibles. Sans groupe, l'utilisateur voit toutes les références.                                        |
 | **Business unit (acheminements)**                                             | Pré-remplit le champ Business unit des acheminements créés par l'utilisateur.                                                          |
@@ -62,13 +62,17 @@ Cliquez sur **Nouvel utilisateur**. Le formulaire a deux parties.
 | **Statut**                                                                        | Actif ou inactif. Un utilisateur inactif ne peut plus se connecter.                                               |
 | **Rôle\***                                                                        | Fonctionnalités accessibles.                                                                                      |
 | **Identifiant utilisateur\***                                                     | Identifiant de connexion, unique.                                                                                 |
-| **Mot de passe\*** / **Confirmer**                                                | 8 caractères minimum, dont 1 caractère spécial, 1 chiffre et 1 majuscule.                                         |
+| **Mot de passe** / **Confirmer**                                                  | En modification uniquement : 8 caractères minimum, dont 1 caractère spécial, 1 chiffre et 1 majuscule.            |
 | **Clé de connexion nomade\***                                                     | Mot de passe du nomade (14 à 24 caractères), visible en modification.                                             |
 | **Types de livraison / d'acheminement / de service / de tournée / de production** | Types de demandes visibles par l'utilisateur (voir ci-dessous).                                                   |
 | **Groupes de visibilité**                                                         | Limite les références de stock visibles. Sans groupe, il voit toutes les références.                              |
 | **Business unit (acheminements)**                                                 | Business unit proposée sur ses acheminements.                                                                     |
 | **Livreur**                                                                       | Indique un chauffeur-livreur du module Track.                                                                     |
 | **Connexion 14 jours**                                                            | L'utilisateur reste connecté 14 jours sans ressaisir son mot de passe, au lieu de la durée de session habituelle. |
+
+{% hint style="info" %}
+À la création, le formulaire n'a pas de champ mot de passe. L'utilisateur reçoit un email « Création de votre compte » avec un bouton **Choisir mon mot de passe** pour définir le sien. Aucun email n'est envoyé si l'utilisateur est inactif.
+{% endhint %}
 
 ### Informations contact
 
