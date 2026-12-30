@@ -13,7 +13,7 @@ Le détail d'une tournée a 3 zones : **Tournée**, **Transports** et **Données
 ## Zone Tournée
 
 * **Numéro**, créateur, **date** de la tournée et **livreur**.
-* **Historique des statuts** (En attente livreur, En cours, Terminée) avec leur horodatage : vert = statut actuel, bleu = passé, gris = pas encore atteint.
+* **Historique des statuts** (En attente livreur, En cours, Terminée) avec leur horodatage et le nom de l’utilisateur à l’origine du changement : vert = statut actuel, bleu = passé, gris = pas encore atteint.
 * **Temps estimé / réel** : l'estimation va du point de départ du calcul des horaires jusqu'à la fin de tournée, avec le temps de passage moyen du [paramétrage](../../../parametrage/tournees.md). Le temps réel va du passage _En cours_ au passage _Terminée_.
 * **Kilomètres estimés / réels** : l'estimation suit le trajet point de départ km › point de départ horaires › points de passage › retour. Le réel utilise les positions GPS du boîtier connecté, si le livreur en a un.
 * **Éléments rejetés** (si besoin) : UL **écartées** par le livreur (introuvables ou non conformes) et livraisons **rejetées** (toutes les UL écartées ou aucune UL préparée), à replanifier sur une autre tournée.
