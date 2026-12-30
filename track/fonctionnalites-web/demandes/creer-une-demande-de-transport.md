@@ -36,6 +36,7 @@ Cochez les natures à livrer. Selon la nature, choisissez la température de con
 
 * UL déjà préparées : activez **Imprimer les étiquettes** pour indiquer le nombre d'UL par nature et imprimer les étiquettes tout de suite.
 * UL pas encore préparées : laissez désactivé, vous imprimerez les étiquettes plus tard.
+* Aucune nature cochée : vous choisirez les natures et leurs quantités directement dans la modale de colisage.
 {% endstep %}
 
 {% step %}
