@@ -38,6 +38,11 @@ Sans filtre, toutes les références sont exportées.
 {% endstep %}
 {% endstepper %}
 
+Lors d'un export unique des références, il est possible de limiter les données exportées grâce à deux filtres, afin de réduire le temps de génération :
+
+* **Bornes de dates de création** : les deux dates (minimum et maximum) doivent être renseignées ensemble, et la date minimum ne peut pas être postérieure à la date maximum ;
+* **Statut** : un ou plusieurs statuts de référence.
+
 {% hint style="info" %}
 Les références et articles exportés sont seulement ceux des groupes de visibilité de l'utilisateur.
 {% endhint %}
