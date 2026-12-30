@@ -17,6 +17,10 @@ La page indique le nombre de **licences actives** (connexions simultanées) et l
 
 **Exporter au format CSV** exporte l'historique.
 
+## Durée de conservation
+
+Conformément au RGPD, les logs de connexion (historique des sessions) sont conservés **moins d'un an** : une tâche planifiée s'exécute chaque jour à 3h du matin et supprime définitivement ceux datant de plus de 1 an − 1 jour. Les connexions plus anciennes ne sont donc plus prises en compte sur cette page.
+
 {% hint style="info" %}
 Le rôle doit avoir le droit **Afficher les licences** (voir [Rôles](roles/)).
 {% endhint %}
