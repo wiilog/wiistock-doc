@@ -64,6 +64,10 @@ Les champs affichés et obligatoires se règlent dans [Paramétrage › Trace �
 
 </details>
 
+{% hint style="info" %}
+Le champ **Client** est alimenté par le référentiel **Contacts**. Si le client n'existe pas encore, saisissez son nom puis sélectionnez **Nouveau contact** : au clic sur **Enregistrer**, le contact est créé dans le référentiel avec le téléphone, l'adresse et le destinataire (« À l'attention de ») saisis. Cette option, aussi disponible à la modification d'une demande, est réservée aux utilisateurs ayant le droit de création sur le **Référentiel** ; les autres doivent sélectionner un contact existant. Pour un contact existant, modifier le téléphone ou l'adresse dans la demande ne change pas le contact du référentiel.
+{% endhint %}
+
 ## Le détail d'une demande
 
 Cliquez sur une ligne de la liste pour ouvrir la demande. Vous y trouvez :
