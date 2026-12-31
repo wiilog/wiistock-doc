@@ -48,11 +48,12 @@ Les articles sont normalement créés lors d'une [réception](ordres/receptions/
 
 ## Imprimer l'étiquette des nouveaux articles
 
-La colonne **Imprimer** permet de repérer d'un coup d'œil les articles dont l'étiquette n'a pas encore été imprimée, par exemple les articles créés automatiquement par l'interface avec votre ERP.
+La colonne **Imprimer** permet de repérer d'un coup d'œil les articles dont l'étiquette n'a pas encore été imprimée, par exemple les articles créés automatiquement par l'interface avec votre ERP. Elle n'est pas affichée par défaut : activez-la dans **Gestion des colonnes**.
 
 * Tant que l'étiquette d'un article n'a pas été imprimée depuis cette colonne, un bouton **Imprimer** est affiché sur sa ligne.
 * Au clic, l'étiquette est générée et l'article est marqué comme « étiquette imprimée » : le bouton disparaît aussitôt, sans recharger la page.
 * La colonne est visible pour les utilisateurs ayant le droit d'afficher les articles.
+* L'impression depuis le menu **⋮** de la ligne ne marque pas l'étiquette comme imprimée : le bouton de la colonne reste affiché.
 
 {% hint style="info" %}
 Les articles existant avant la mise en place de cette fonctionnalité sont considérés comme déjà imprimés : le bouton n'apparaît que pour les articles créés ensuite.
@@ -78,7 +79,7 @@ Cliquez sur **Modifier** pour changer le libellé, le prix, l'anomalie, le lot, 
 
 Le menu **⋮** d'une ligne propose :
 
-* **Imprimer** : imprimer l'étiquette de l'article (réimpression possible à tout moment) ;
+* **Imprimer** : imprimer l'étiquette de l'article (réimpression possible à tout moment, sans la marquer comme imprimée, voir [Imprimer l'étiquette des nouveaux articles](#imprimer-letiquette-des-nouveaux-articles)) ;
 * **Accéder à la demande** : si l'article est dans une demande ;
 * **Voir mouvements de traçabilité** ;
 * **Historique des données** : si l'article est associé à un objet connecté (icône wifi) ;
@@ -88,6 +89,6 @@ Le menu **⋮** d'une ligne propose :
 
 <summary>Colonnes disponibles</summary>
 
-Imprimer, Libellé, Référence article, Référence fournisseur, Code barre, Type, Statut, Quantité, Emplacement, Prix unitaire, Dernier inventaire, Lot, Date d'entrée en stock, Date d'expiration, Commentaire, et les champs libres.
+Imprimer (masquée par défaut), Libellé, Référence article, Référence fournisseur, Code barre, Type, Statut, Quantité, Emplacement, Prix unitaire, Dernier inventaire, Lot, Date d'entrée en stock, Date d'expiration, Commentaire, et les champs libres.
 
 </details>
