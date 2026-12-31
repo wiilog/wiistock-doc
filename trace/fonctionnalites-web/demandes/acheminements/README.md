@@ -85,6 +85,34 @@ Le menu **⋮** en haut à gauche regroupe les actions :
 | **Modifier**                                                                                                                                    | Modifier la demande (sauf le type et le statut).                                                                                              |
 | **Supprimer**                                                                                                                                   | Supprimer la demande après confirmation.                                                                                                      |
 
+## Générer des UL
+
+Le bouton **Générer des UL**, au-dessus de la **Liste des UL**, crée plusieurs UL en une seule fois et les ajoute à la demande. Il est proposé si vos droits vous permettent de modifier la demande dans son statut actuel.
+
+{% stepper %}
+{% step %}
+### Ouvrir la fenêtre
+
+Cliquez sur **Générer des UL**. La fenêtre **Générer des unités logistiques** propose une quantité pour chaque nature autorisée sur les acheminements.
+
+Chaque quantité est pré-remplie avec la **Quantité par défaut de l'acheminement** de la [nature](../../../../referentiel/natures.md), ou avec 0 si elle n'est pas renseignée.
+{% endstep %}
+
+{% step %}
+### Saisir les quantités
+
+Utilisez les boutons **−** et **+** ou saisissez le nombre au clavier. Le bouton **Générer** reste grisé tant que toutes les quantités sont à 0. Vous pouvez générer jusqu'à 500 UL à la fois.
+{% endstep %}
+
+{% step %}
+### Générer
+
+Cliquez sur **Générer**. Les UL apparaissent dans la **Liste des UL** et l'acheminement est inscrit dans l'historique de chacune d'elles. Pour fermer la fenêtre sans rien créer, cliquez sur **Annuler**.
+{% endstep %}
+{% endstepper %}
+
+Le code de chaque UL est composé du préfixe de sa nature, du numéro de l'acheminement et d'un compteur à trois chiffres.
+
 ## Retrouver une demande
 
 * **Filtres** : période (la flèche permet de choisir la date de **création**, de **validation**, de **traitement** ou d'**échéance**), **N° demande**, **Statut**, **Type**, **Emplacement de prise**, **Emplacement de dépose**, **Demandeurs**, **Transporteur**, **Urgences**, **Intervenant**, **N° commande**, **Destination**, **Business unit**, **Numéro projet**, **Unité(s) logistique(s)**.
